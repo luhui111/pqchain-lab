@@ -1,0 +1,7 @@
+.DS_Store
+/*.pdf
+pqchain/runs/
+pqchain/three-node-run.md
+*.sqlite
+*.sqlite-*
+blocks.json
