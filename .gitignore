@@ -5,3 +5,4 @@ pqchain/three-node-run.md
 *.sqlite
 *.sqlite-*
 blocks.json
+/专利申请工作稿/
