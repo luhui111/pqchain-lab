@@ -1,0 +1,31 @@
+name: 报告 Bug
+description: 报告运行、测试或文档示例中遇到的问题。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: 运行环境
+      description: 请填写操作系统和 Node.js 版本。如果知道，也请附上项目的提交号。
+      placeholder: "例如：macOS，Node.js 25.8.2"
+  - type: textarea
+    id: steps
+    attributes:
+      label: 如何复现？
+      description: 请列出运行的命令和操作顺序。如果问题偶尔出现，也请说明。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你预期看到什么？
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际发生了什么？
+      description: 可以附上相关报错或日志片段。请先移除私钥、令牌和个人信息。
+    validations:
+      required: true

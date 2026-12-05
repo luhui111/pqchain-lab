@@ -1,0 +1,19 @@
+name: 提出建议
+description: 建议新功能、实验场景或文档改进。
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: 你想解决什么问题？
+      description: 请描述使用场景，以及当前遇到的不便。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 你希望有什么改进？
+      description: 可以举例说明改进后你希望能做什么。
+    validations:
+      required: true

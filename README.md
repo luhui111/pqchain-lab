@@ -31,8 +31,8 @@ C 确认 A 分支上付给 Bob 的 300 枚测试币并写入磁盘，演示程�
 
 ## 反馈与商用授权
 
-欢迎通过 [Issues](https://github.com/luhui111/pqchain-lab/issues) 报告问题、讨论实验结果或提出建议。个人和企业都可以免费参与。
+个人和企业都可以免费反馈。遇到问题时可直接[报告 Bug](https://github.com/luhui111/pqchain-lab/issues/new?template=bug.yml)，有想法可[提出建议](https://github.com/luhui111/pqchain-lab/issues/new?template=suggestion.yml)。
 
-如需将代码用于商业产品、收费服务或支持商业运营的内部系统，可通过 [新建议题](https://github.com/luhui111/pqchain-lab/issues/new) 联系 luhui111，说明拟用版本和用途。取得明确书面授权后方可商用。
+如需将代码用于商业产品、收费服务或支持商业运营的内部系统，请向 luhui111 [申请商用书面授权](https://github.com/luhui111/pqchain-lab/issues/new?template=commercial-license.yml)。取得明确书面授权后方可商用。
 
 Copyright © 2026 luhui111。

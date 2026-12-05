@@ -1,0 +1,33 @@
+name: 申请商用书面授权
+description: 向项目发起人 luhui111 说明拟用版本、商业用途和授权范围。
+title: "[商用授权申请] "
+assignees: ["luhui111"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这是公开议题。请只填写可公开的信息，保密的客户名称、合同和私人联系方式请留待另行沟通。
+
+        商用前须取得 **luhui111 的单独书面授权**。提交此表单仅表示发起申请，费用和授权范围由双方书面约定。[项目许可全文](https://github.com/luhui111/pqchain-lab/blob/main/LICENSE.md)
+  - type: input
+    id: version
+    attributes:
+      label: 拟使用的版本
+      description: 请填写提交号、标签或分支；仍在选型时可填“待定”。
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 商业用途和希望获准的范围
+      description: 请描述准备如何使用代码，以及由谁部署或使用。
+      placeholder: "例如：我们想修改节点程序，为客户提供托管服务；由团队部署，不向客户分发代码。"
+    validations:
+      required: true
+  - type: checkboxes
+    id: acknowledgment
+    attributes:
+      label: 书面授权
+      options:
+        - label: 我了解，须先取得 luhui111 的明确书面授权，才可开始商业使用。
+          required: true
